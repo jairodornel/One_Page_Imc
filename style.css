@@ -1,0 +1,88 @@
+*{
+    margin: 40px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased; /* Deixa as letras mais nítidas no Chrome/Safari */
+}
+
+p {
+    font-size: 18px;          /* Tamanho confortável para leitura */
+    line-height: 1.6;         /* Dá "ar" para o texto respirar */
+    color: #333333;           /* Evite o preto puro (#000); um cinza muito escuro é menos cansativo */
+} 
+
+h1, h2 {
+    margin-bottom: 0.5em;     /* Espaço abaixo do título */
+    color: #333333; 
+    line-height: 1.2;
+}
+
+p {
+    margin-bottom: 1.5em;     /* Espaço generoso entre um parágrafo e outro */
+}
+
+.cem{
+
+    text-align: center;
+}
+
+#imag {
+    
+    width: 500px;
+    height: auto;
+    border-radius: 35px;
+
+    
+
+} 
+
+#imagg {
+    margin: 0;
+    display: grid;
+    place-items: center; /* Faz o trabalho de centralizar nos dois eixos */
+    height: 100vh;
+}
+
+
+#inpuu {
+
+    border: solid 1px #333333; 
+    border-radius: 8px;
+}
+
+#inpuuu{
+    width: 260px;
+}
+
+ #inpuuu input {
+    
+    width: 100%;  /* Todos vão medir 350px automaticamente */
+    display: block;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+
+     
+    button {
+    padding: 12px 24px;       /* Espaçamento interno (conforto visual) */
+    font-size: 16px;
+    font-weight: 600;         /* Texto levemente em negrito */
+    border: none;             /* Remove a borda padrão feia */
+    border-radius: 8px;       /* Cantos arredondados (mais amigável) */
+    cursor: pointer;          /* Faz aparecer a "mãozinha" ao passar o mouse */
+    background-color: #808080; /* Uma cor cinza moderna */
+    color: white;
+    margin-top: 10px; 
+}
+
+#resul {
+
+    font-size: 26px; 
+    font-weight: bold; 
+    margin-bottom: 20px; 
+}
